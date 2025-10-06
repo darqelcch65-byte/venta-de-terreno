@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.header {
+    background-color: #005a64;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.header .subtitulo {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+.image-section {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.property-image {
+    width: 80%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.descripcion {
+    padding: 2rem;
+    background-color: #fff;
+    text-align: center;
+    margin: 1rem 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.descripcion h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.descripcion ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 1rem 0;
+    text-align: left;
+    display: inline-block;
+}
+
+.descripcion li {
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+}
+.descripcion  {
+    margin-top: 1rem;
+}
+
+.desc-image{
+    width: 200%;        
+    max-width: 600px;  
+    height: auto;      
+    display: block;
+    margin: 1rem auto;
+}
+
+
+.galeria{
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 10px; 
+  justify-content: center;
+}
+
+.galeria-imagen{
+  width: 200px; 
+  height: auto; 
+  object-fit: cover; 
+  border: 1px solid #ccc; 
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3); 
+}
+
+.informacion_adicional {
+    background-color: #ff7f50;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 2rem 0;
+}
+
+.informacion_adicional h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.informacion_adicional p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.informacion_adicional form input {
+    padding: 0.8rem;
+    margin: 0.5rem;
+    width: 80%;
+    max-width: 400px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.informacion_adicional form button {
+    padding: 0.8rem;
+    background-color: #005a64;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    width: 80%;
+    max-width: 400px;
+    margin-top: 1rem;
+}
+
+.informacion_adicional form button:hover {
+    background-color: #077575;
+}
+
+.precio_y_redes {
+    background-color: #7bff00;
+    padding: 2rem;
+    margin: 2rem 0;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.precio_y_redes h3 {
+    font-size: 1.6rem;
+    color: #005a64;
+    margin-bottom: 1rem;
+}
+
+.precio {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #029740;
+    margin-bottom: 1.5rem;
+}
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.redes-sociales a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #005a64;
+    padding: 0.7rem 1.5rem;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    transition: background 0.2s;
+}
+
+.redes-sociales a.red-facebook { background-color: #3b5998; }
+.redes-sociales a.red-instagram { background-color: #e1306c; }
+.redes-sociales a.red-whatsapp { background-color: #25d366; }
+.redes-sociales a:hover {
+    background-color: #03d3d3;
+}
+
+.consultas {
+    background-color: #00aeff;
+    padding: 2rem;
+    margin: 2rem 0;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.consultas h3 {
+    font-size: 1.6rem;
+    color: #005a64;
+    margin-bottom: 1rem;
+}
+
+.consultas-lista {
+    margin-bottom: 1.5rem;
+}
+
+.form-consulta input,
+.form-consulta textarea {
+    width: 90%;
+    max-width: 400px;
+    padding: 0.7rem;
+    margin: 0.5rem 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form-consulta button {
+    padding: 0.8rem 2rem;
+    background-color: #005a64;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+.form-consulta button:hover {
+    background-color: #077575;
+}
+
+.footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.footer p {
+    font-size: 1rem;
+}
